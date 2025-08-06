@@ -1,0 +1,9 @@
+Changpeng Shao (2018). Reconsider HHL algorithm and its related quantum machine learning algorithms. *arXiv*. http://arxiv.org/abs/1803.01486v1
+
+Leonard Wossnig (2021). Quantum Machine Learning For Classical Data. *arXiv*. http://arxiv.org/abs/2105.03684v2
+
+Venkat R. Dasari, Mee Seong Im, & Lubjana Beshaj (2019). Solving machine learning optimization problems using quantum computers. *arXiv*. http://arxiv.org/abs/1911.08587v1
+
+Xun Gao, Zhengyu Zhang, & Luming Duan (2017). An efficient quantum algorithm for generative machine learning. *arXiv*. http://arxiv.org/abs/1711.02038v1
+
+Yunfei Wang, & Junyu Liu (2024). A comprehensive review of Quantum Machine Learning: from NISQ to Fault Tolerance. *arXiv*. http://arxiv.org/abs/2401.11351v2

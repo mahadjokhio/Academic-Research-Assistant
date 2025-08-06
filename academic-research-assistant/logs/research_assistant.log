@@ -1,0 +1,283 @@
+2025-08-06 13:00:44,350 - src.utils.logging - INFO - Database initialized at: data/research.db
+2025-08-06 14:03:20,953 - src.utils.logging - INFO - Database initialized at: data/research.db
+2025-08-06 14:05:15,553 - src.utils.logging - INFO - Database initialized at: data/research.db
+2025-08-06 14:06:45,879 - src.utils.logging - INFO - Initialized Gemini client with model: gemini-2.5-flash
+2025-08-06 14:06:45,883 - src.utils.logging - INFO - Using Semantic Scholar public API (no authentication)
+2025-08-06 14:06:45,889 - src.utils.logging - INFO - Initialized Gemini client with model: gemini-2.5-flash
+2025-08-06 14:06:45,894 - src.utils.logging - INFO - Initialized Gemini client with model: gemini-2.5-flash
+2025-08-06 14:06:46,203 - src.utils.logging - INFO - Initialized Gemini client with model: gemini-2.5-flash
+2025-08-06 14:06:46,207 - src.utils.logging - INFO - Initialized Gemini client with model: gemini-2.5-flash
+2025-08-06 14:06:46,212 - src.utils.logging - INFO - Research crew initialized with all agents
+2025-08-06 14:06:46,216 - src.utils.logging - INFO - Starting research workflow for: Quantum machine learning algorithms
+2025-08-06 14:06:46,218 - src.utils.logging - INFO - Step 1: Conducting literature survey...
+2025-08-06 14:06:46,220 - src.utils.logging - INFO - Starting literature survey for: Quantum machine learning algorithms
+2025-08-06 14:06:57,082 - src.utils.logging - INFO - Searching for: Quantum machine learning algorithms
+2025-08-06 14:06:57,085 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=Quantum+machine+learning+algorithms&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-08-06 14:06:58,642 - arxiv - INFO - Got first page: 100 of 1013952 total results
+2025-08-06 14:07:58,674 - src.utils.logging - INFO - Found 20 papers on arXiv for query: Quantum machine learning algorithms
+2025-08-06 14:07:59,700 - src.utils.logging - WARNING - Rate limit exceeded, waiting 60 seconds...
+2025-08-06 14:08:59,703 - src.utils.logging - INFO - Removed 0 duplicates
+2025-08-06 14:11:00,267 - src.utils.logging - INFO - Literature survey completed: 19 relevant papers found
+2025-08-06 14:11:00,269 - src.utils.logging - INFO - Step 2: Extracting research notes...
+2025-08-06 14:11:00,272 - src.utils.logging - INFO - Processing 19 papers for note extraction
+2025-08-06 14:11:00,274 - src.utils.logging - INFO - Processing paper: A comprehensive review of Quantum Machine Learning: from NISQ to Fault Tolerance
+2025-08-06 14:11:17,662 - src.utils.logging - INFO - Extracted 5 notes (5 saved) from paper: A comprehensive review of Quantum Machine Learning: from NISQ to Fault Tolerance
+2025-08-06 14:11:17,665 - src.utils.logging - INFO - Processing paper: Reconsider HHL algorithm and its related quantum machine learning algorithms
+2025-08-06 14:11:30,736 - src.utils.logging - INFO - Extracted 7 notes (7 saved) from paper: Reconsider HHL algorithm and its related quantum machine learning algorithms
+2025-08-06 14:11:30,738 - src.utils.logging - INFO - Processing paper: Solving machine learning optimization problems using quantum computers
+2025-08-06 14:11:44,536 - src.utils.logging - INFO - Extracted 6 notes (6 saved) from paper: Solving machine learning optimization problems using quantum computers
+2025-08-06 14:11:44,538 - src.utils.logging - INFO - Processing paper: Quantum Machine Learning For Classical Data
+2025-08-06 14:12:00,731 - src.utils.logging - INFO - Extracted 9 notes (9 saved) from paper: Quantum Machine Learning For Classical Data
+2025-08-06 14:12:00,734 - src.utils.logging - INFO - Processing paper: An efficient quantum algorithm for generative machine learning
+2025-08-06 14:12:14,238 - src.utils.logging - INFO - Extracted 7 notes (7 saved) from paper: An efficient quantum algorithm for generative machine learning
+2025-08-06 14:12:14,241 - src.utils.logging - INFO - Progress: 5/19 papers processed, 34 notes extracted
+2025-08-06 14:12:14,243 - src.utils.logging - INFO - Processing paper: Systematic Literature Review: Quantum Machine Learning and its applications
+2025-08-06 14:12:33,434 - src.utils.logging - INFO - Extracted 10 notes (10 saved) from paper: Systematic Literature Review: Quantum Machine Learning and its applications
+2025-08-06 14:12:33,437 - src.utils.logging - INFO - Processing paper: Quantum Semi-Supervised Kernel Learning
+2025-08-06 14:12:46,055 - src.utils.logging - INFO - Extracted 7 notes (7 saved) from paper: Quantum Semi-Supervised Kernel Learning
+2025-08-06 14:12:46,057 - src.utils.logging - INFO - Processing paper: Quantum Text Classifier -- A Synchronistic Approach Towards Classical and Quantum Machine Learning
+2025-08-06 14:13:06,623 - src.utils.logging - INFO - Extracted 7 notes (7 saved) from paper: Quantum Text Classifier -- A Synchronistic Approach Towards Classical and Quantum Machine Learning
+2025-08-06 14:13:06,625 - src.utils.logging - INFO - Processing paper: Quantum Semi-Supervised Learning with Quantum Supremacy
+2025-08-06 14:16:51,356 - src.utils.logging - INFO - Extracted 9 notes (9 saved) from paper: Quantum Semi-Supervised Learning with Quantum Supremacy
+2025-08-06 14:16:51,359 - src.utils.logging - INFO - Processing paper: An Independent Implementation of Quantum Machine Learning Algorithms in Qiskit for Genomic Data
+2025-08-06 14:17:10,167 - src.utils.logging - INFO - Extracted 5 notes (5 saved) from paper: An Independent Implementation of Quantum Machine Learning Algorithms in Qiskit for Genomic Data
+2025-08-06 14:17:10,170 - src.utils.logging - INFO - Progress: 10/19 papers processed, 72 notes extracted
+2025-08-06 14:17:10,172 - src.utils.logging - INFO - Processing paper: Implementation of Quantum Machine Learning for Electronic Structure Calculations of Periodic Systems on Quantum Computing Devices
+2025-08-06 14:17:25,239 - src.utils.logging - INFO - Extracted 8 notes (8 saved) from paper: Implementation of Quantum Machine Learning for Electronic Structure Calculations of Periodic Systems on Quantum Computing Devices
+2025-08-06 14:17:25,242 - src.utils.logging - INFO - Processing paper: Quantum machine learning for data scientists
+2025-08-06 14:17:40,016 - src.utils.logging - INFO - Extracted 6 notes (6 saved) from paper: Quantum machine learning for data scientists
+2025-08-06 14:17:40,019 - src.utils.logging - INFO - Processing paper: Advantage of Quantum Machine Learning from General Computational Advantages
+2025-08-06 14:17:56,853 - src.utils.logging - INFO - Extracted 9 notes (9 saved) from paper: Advantage of Quantum Machine Learning from General Computational Advantages
+2025-08-06 14:17:56,856 - src.utils.logging - INFO - Processing paper: Quantum Hamiltonian Embedding of Images for Data Reuploading Classifiers
+2025-08-06 14:18:12,387 - src.utils.logging - INFO - Extracted 7 notes (7 saved) from paper: Quantum Hamiltonian Embedding of Images for Data Reuploading Classifiers
+2025-08-06 14:18:12,390 - src.utils.logging - INFO - Processing paper: Robustness Verification of Quantum Classifiers
+2025-08-06 14:18:28,692 - src.utils.logging - INFO - Extracted 7 notes (7 saved) from paper: Robustness Verification of Quantum Classifiers
+2025-08-06 14:18:28,695 - src.utils.logging - INFO - Progress: 15/19 papers processed, 109 notes extracted
+2025-08-06 14:18:28,697 - src.utils.logging - INFO - Processing paper: Quantum Learning Machine
+2025-08-06 14:18:43,557 - src.utils.logging - INFO - Extracted 5 notes (5 saved) from paper: Quantum Learning Machine
+2025-08-06 14:18:43,559 - src.utils.logging - INFO - Processing paper: Machine learning methods in quantum computing theory
+2025-08-06 14:18:59,844 - src.utils.logging - INFO - Extracted 8 notes (8 saved) from paper: Machine learning methods in quantum computing theory
+2025-08-06 14:18:59,847 - src.utils.logging - INFO - Processing paper: Qsun: an open-source platform towards practical quantum machine learning applications
+2025-08-06 14:19:16,336 - src.utils.logging - INFO - Extracted 7 notes (7 saved) from paper: Qsun: an open-source platform towards practical quantum machine learning applications
+2025-08-06 14:19:16,338 - src.utils.logging - INFO - Processing paper: Advanced For-Loop for QML algorithm search
+2025-08-06 14:19:34,780 - src.utils.logging - INFO - Extracted 9 notes (9 saved) from paper: Advanced For-Loop for QML algorithm search
+2025-08-06 14:19:34,782 - src.utils.logging - INFO - Note extraction completed: 138 notes from 19/19 papers
+2025-08-06 14:19:34,785 - src.utils.logging - INFO - Step 3: Synthesizing research themes...
+2025-08-06 14:19:34,787 - src.utils.logging - INFO - Synthesizing themes from 138 research notes
+2025-08-06 14:19:35,173 - src.utils.logging - INFO - Created 59 note clusters
+2025-08-06 14:19:41,435 - src.utils.logging - INFO - Created theme: HHL Algorithm: Unveiling Critical Caveats and Practical Implications
+
+**DESCRIPTION:**
+This research
+2025-08-06 14:19:52,799 - src.utils.logging - INFO - Created theme: Accelerating Abstract ML with Quantum Parallelism
+2025-08-06 14:19:58,934 - src.utils.logging - INFO - Created theme: Quantum Machine Learning: Complexity Bounds & Novel Frameworks
+2025-08-06 14:20:04,436 - src.utils.logging - INFO - Created theme: Quantum Algorithms for Quantum Data: A Key QML Frontier
+2025-08-06 14:20:09,502 - src.utils.logging - INFO - Created theme: Exponential Quantum Advantage in Generative ML
+
+**DESCRIPTION:**
+This theme explores quantum generat
+2025-08-06 14:20:16,892 - src.utils.logging - INFO - Created theme: Quantum Semi-Supervised Algorithm: Exponential Speedup
+2025-08-06 14:20:23,988 - src.utils.logging - INFO - Created theme: Systematic Review of Quantum Machine Learning Research
+2025-08-06 14:20:30,333 - src.utils.logging - INFO - Created theme: Quantum Machine Learning Algorithms: Review & Evaluation
+2025-08-06 14:20:35,300 - src.utils.logging - INFO - Created theme: Quantum Algorithms for Semi-Supervised Support Vector Machines
+2025-08-06 14:20:41,494 - src.utils.logging - INFO - Created theme: QTC: A Novel Quantum Text Classification Framework
+2025-08-06 14:20:47,203 - src.utils.logging - INFO - Created theme: Protocol for Quantum ML Algorithm Design & Quantum Supremacy
+2025-08-06 14:20:53,817 - src.utils.logging - INFO - Created theme: Quantum Supremacy in Matrix Operations and Learning
+2025-08-06 14:20:59,227 - src.utils.logging - INFO - Created theme: Hybrid Quantum Machine Learning for Electronic Structure
+2025-08-06 14:21:03,740 - src.utils.logging - INFO - Created theme: Demystifying Quantum Machine Learning for Data Scientists
+
+**DESCRIPTION:** This theme centers on de
+2025-08-06 14:21:11,783 - src.utils.logging - INFO - Created theme: New Techniques for Quantum Machine Learning Algorithms
+2025-08-06 14:21:18,009 - src.utils.logging - INFO - Created theme: Provable QML Advantage for General Supervised Learning
+2025-08-06 14:21:24,008 - src.utils.logging - INFO - Created theme: Quantum ML: Data Reuploading & Hamiltonian Embedding
+2025-08-06 14:21:28,159 - src.utils.logging - INFO - Created theme: Formal Framework for Robust QML Verification
+2025-08-06 14:21:35,660 - src.utils.logging - INFO - Created theme: Hybrid Quantum-Classical ML: Tree Tensor Networks on IBM Processors
+
+**DESCRIPTION:**
+This research 
+2025-08-06 14:21:42,581 - src.utils.logging - INFO - Created theme: Agentic AI for Hybrid Quantum Machine Learning Exploration
+
+**DESCRIPTION:**
+This research theme exp
+2025-08-06 14:21:47,276 - src.utils.logging - INFO - Created theme: Qsun: Open-Source QVM for Practical Quantum Machine Learning
+2025-08-06 14:21:49,268 - src.utils.logging - INFO - Synthesized 21 research themes
+2025-08-06 14:21:49,270 - src.utils.logging - INFO - Step 4: Generating citations...
+2025-08-06 14:21:49,381 - src.utils.logging - INFO - Generated citation for: A comprehensive review of Quantum Machine Learning: from NISQ to Fault Tolerance
+2025-08-06 14:21:49,466 - src.utils.logging - INFO - Generated citation for: Reconsider HHL algorithm and its related quantum machine learning algorithms
+2025-08-06 14:21:49,552 - src.utils.logging - INFO - Generated citation for: Solving machine learning optimization problems using quantum computers
+2025-08-06 14:21:49,636 - src.utils.logging - INFO - Generated citation for: Quantum Machine Learning For Classical Data
+2025-08-06 14:21:49,744 - src.utils.logging - INFO - Generated citation for: An efficient quantum algorithm for generative machine learning
+2025-08-06 14:21:49,828 - src.utils.logging - INFO - Generated citation for: Systematic Literature Review: Quantum Machine Learning and its applications
+2025-08-06 14:21:49,914 - src.utils.logging - INFO - Generated citation for: Quantum Semi-Supervised Kernel Learning
+2025-08-06 14:21:49,998 - src.utils.logging - INFO - Generated citation for: Quantum Text Classifier -- A Synchronistic Approach Towards Classical and Quantum Machine Learning
+2025-08-06 14:21:50,083 - src.utils.logging - INFO - Generated citation for: Quantum Semi-Supervised Learning with Quantum Supremacy
+2025-08-06 14:21:50,168 - src.utils.logging - INFO - Generated citation for: An Independent Implementation of Quantum Machine Learning Algorithms in Qiskit for Genomic Data
+2025-08-06 14:21:50,253 - src.utils.logging - INFO - Generated citation for: Implementation of Quantum Machine Learning for Electronic Structure Calculations of Periodic Systems on Quantum Computing Devices
+2025-08-06 14:21:50,338 - src.utils.logging - INFO - Generated citation for: Quantum machine learning for data scientists
+2025-08-06 14:21:50,423 - src.utils.logging - INFO - Generated citation for: Advantage of Quantum Machine Learning from General Computational Advantages
+2025-08-06 14:21:50,520 - src.utils.logging - INFO - Generated citation for: Quantum Hamiltonian Embedding of Images for Data Reuploading Classifiers
+2025-08-06 14:21:50,656 - src.utils.logging - INFO - Generated citation for: Robustness Verification of Quantum Classifiers
+2025-08-06 14:21:50,742 - src.utils.logging - INFO - Generated citation for: Quantum Learning Machine
+2025-08-06 14:21:50,827 - src.utils.logging - INFO - Generated citation for: Machine learning methods in quantum computing theory
+2025-08-06 14:21:50,912 - src.utils.logging - INFO - Generated citation for: Qsun: an open-source platform towards practical quantum machine learning applications
+2025-08-06 14:21:50,997 - src.utils.logging - INFO - Generated citation for: Advanced For-Loop for QML algorithm search
+2025-08-06 14:21:50,999 - src.utils.logging - INFO - Step 5: Writing paper draft...
+2025-08-06 14:21:51,001 - src.utils.logging - INFO - Compiling full draft for: Quantum machine learning algorithms
+2025-08-06 14:22:13,716 - src.utils.logging - WARNING - Response blocked due to safety concerns - using fallback
+2025-08-06 14:23:51,495 - src.utils.logging - INFO - Full draft compilation completed
+2025-08-06 14:23:51,497 - src.utils.logging - INFO - Step 6: Inserting citations...
+2025-08-06 14:24:12,281 - src.utils.logging - WARNING - Response blocked due to safety concerns - using fallback
+2025-08-06 14:25:55,545 - src.utils.logging - WARNING - Response blocked due to safety concerns - using fallback
+2025-08-06 14:26:19,532 - src.utils.logging - INFO - Research workflow completed successfully in 0:19:33.314336
+2025-08-06 14:28:36,489 - src.utils.logging - WARNING - Received raw tuple/list row - this indicates a database issue
+2025-08-06 14:28:36,492 - src.utils.logging - WARNING - Received raw tuple/list row - this indicates a database issue
+2025-08-06 14:28:36,495 - src.utils.logging - WARNING - Received raw tuple/list row - this indicates a database issue
+2025-08-06 14:28:36,496 - src.utils.logging - WARNING - Received raw tuple/list row - this indicates a database issue
+2025-08-06 14:28:36,498 - src.utils.logging - WARNING - Received raw tuple/list row - this indicates a database issue
+2025-08-06 14:28:36,501 - src.utils.logging - WARNING - Received raw tuple/list row - this indicates a database issue
+2025-08-06 14:29:10,882 - src.utils.logging - WARNING - Received raw tuple/list row - this indicates a database issue
+2025-08-06 14:29:10,885 - src.utils.logging - WARNING - Received raw tuple/list row - this indicates a database issue
+2025-08-06 14:29:10,887 - src.utils.logging - WARNING - Received raw tuple/list row - this indicates a database issue
+2025-08-06 14:29:10,889 - src.utils.logging - WARNING - Received raw tuple/list row - this indicates a database issue
+2025-08-06 14:29:10,890 - src.utils.logging - WARNING - Received raw tuple/list row - this indicates a database issue
+2025-08-06 14:29:10,892 - src.utils.logging - WARNING - Received raw tuple/list row - this indicates a database issue
+2025-08-06 14:29:10,894 - src.utils.logging - WARNING - Received raw tuple/list row - this indicates a database issue
+2025-08-06 14:29:10,896 - src.utils.logging - WARNING - Received raw tuple/list row - this indicates a database issue
+2025-08-06 14:29:10,897 - src.utils.logging - WARNING - Received raw tuple/list row - this indicates a database issue
+2025-08-06 14:29:10,900 - src.utils.logging - WARNING - Received raw tuple/list row - this indicates a database issue
+2025-08-06 14:34:11,408 - src.utils.logging - ERROR - Error caching columns for papers: 'DatabaseManager' object has no attribute '_column_cache'
+2025-08-06 14:35:34,772 - src.utils.logging - INFO - Database initialized at: data/research.db
+2025-08-06 14:36:32,900 - src.utils.logging - INFO - Database initialized at: data/research.db
+2025-08-06 14:40:04,619 - src.utils.logging - INFO - Database initialized at: data/research.db
+2025-08-06 14:40:38,866 - src.utils.logging - INFO - Database initialized at: data/research.db
+2025-08-06 14:40:50,759 - src.utils.logging - INFO - Initialized Gemini client with model: gemini-2.5-flash
+2025-08-06 14:40:50,763 - src.utils.logging - INFO - Using Semantic Scholar public API (no authentication)
+2025-08-06 14:40:50,770 - src.utils.logging - INFO - Initialized Gemini client with model: gemini-2.5-flash
+2025-08-06 14:40:50,773 - src.utils.logging - INFO - Initialized Gemini client with model: gemini-2.5-flash
+2025-08-06 14:40:50,776 - src.utils.logging - INFO - Initialized Gemini client with model: gemini-2.5-flash
+2025-08-06 14:40:50,779 - src.utils.logging - INFO - Initialized Gemini client with model: gemini-2.5-flash
+2025-08-06 14:40:50,782 - src.utils.logging - INFO - Research crew initialized with all agents
+2025-08-06 14:40:50,788 - src.utils.logging - INFO - Starting research workflow for: Quantum machine learning algorithms
+2025-08-06 14:40:50,789 - src.utils.logging - INFO - Step 1: Conducting literature survey...
+2025-08-06 14:40:50,791 - src.utils.logging - INFO - Starting literature survey for: Quantum machine learning algorithms
+2025-08-06 14:41:00,086 - src.utils.logging - INFO - Searching for: Quantum machine learning algorithms
+2025-08-06 14:41:00,088 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=Quantum+machine+learning+algorithms&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-08-06 14:41:01,524 - arxiv - INFO - Got first page: 100 of 1013952 total results
+2025-08-06 14:41:16,529 - src.utils.logging - INFO - Found 5 papers on arXiv for query: Quantum machine learning algorithms
+2025-08-06 14:41:17,617 - src.utils.logging - WARNING - Rate limit exceeded, waiting 60 seconds...
+2025-08-06 14:42:17,620 - src.utils.logging - INFO - Removed 0 duplicates
+2025-08-06 14:42:44,256 - src.utils.logging - INFO - Literature survey completed: 5 relevant papers found
+2025-08-06 14:42:44,258 - src.utils.logging - INFO - Step 2: Extracting research notes...
+2025-08-06 14:42:44,260 - src.utils.logging - INFO - Processing 5 papers for note extraction
+2025-08-06 14:42:44,262 - src.utils.logging - INFO - Processing paper: A comprehensive review of Quantum Machine Learning: from NISQ to Fault Tolerance
+2025-08-06 14:42:58,316 - src.utils.logging - INFO - Extracted 5 notes (5 saved) from paper: A comprehensive review of Quantum Machine Learning: from NISQ to Fault Tolerance
+2025-08-06 14:42:58,319 - src.utils.logging - INFO - Processing paper: Reconsider HHL algorithm and its related quantum machine learning algorithms
+2025-08-06 14:43:15,073 - src.utils.logging - INFO - Extracted 7 notes (7 saved) from paper: Reconsider HHL algorithm and its related quantum machine learning algorithms
+2025-08-06 14:43:15,075 - src.utils.logging - INFO - Processing paper: Solving machine learning optimization problems using quantum computers
+2025-08-06 14:43:28,654 - src.utils.logging - INFO - Extracted 7 notes (7 saved) from paper: Solving machine learning optimization problems using quantum computers
+2025-08-06 14:43:28,657 - src.utils.logging - INFO - Processing paper: Quantum Machine Learning For Classical Data
+2025-08-06 14:43:47,715 - src.utils.logging - INFO - Extracted 9 notes (9 saved) from paper: Quantum Machine Learning For Classical Data
+2025-08-06 14:43:47,717 - src.utils.logging - INFO - Processing paper: An efficient quantum algorithm for generative machine learning
+2025-08-06 14:44:02,910 - src.utils.logging - INFO - Extracted 8 notes (8 saved) from paper: An efficient quantum algorithm for generative machine learning
+2025-08-06 14:44:02,913 - src.utils.logging - INFO - Progress: 5/5 papers processed, 36 notes extracted
+2025-08-06 14:44:02,916 - src.utils.logging - INFO - Note extraction completed: 36 notes from 5/5 papers
+2025-08-06 14:44:02,918 - src.utils.logging - INFO - Step 3: Synthesizing research themes...
+2025-08-06 14:44:02,920 - src.utils.logging - INFO - Synthesizing themes from 36 research notes
+2025-08-06 14:44:02,941 - src.utils.logging - INFO - Created 15 note clusters
+2025-08-06 14:44:09,588 - src.utils.logging - INFO - Created theme: Critical Analysis of HHL Quantum Algorithm Caveats
+
+**DESCRIPTION:** This research theme focuses on 
+2025-08-06 14:44:14,138 - src.utils.logging - INFO - Created theme: Quantum-Accelerated Machine Learning Optimization
+
+**DESCRIPTION:**
+This research theme addresses th
+2025-08-06 14:44:21,639 - src.utils.logging - INFO - Created theme: Computational Bounds for Supervised QML Algorithms
+2025-08-06 14:44:26,140 - src.utils.logging - INFO - Created theme: Unlocking QML: Quantum Data & Exponential Speedup
+2025-08-06 14:44:31,790 - src.utils.logging - INFO - Created theme: Efficient Quantum Generative AI: Exponential Power
+2025-08-06 14:44:32,298 - src.utils.logging - INFO - Synthesized 5 research themes
+2025-08-06 14:44:32,300 - src.utils.logging - INFO - Step 4: Generating citations...
+2025-08-06 14:44:32,303 - src.utils.logging - INFO - Step 5: Writing paper draft...
+2025-08-06 14:44:32,305 - src.utils.logging - INFO - Compiling full draft for: Quantum machine learning algorithms
+2025-08-06 14:44:54,202 - src.utils.logging - WARNING - Response blocked due to safety concerns - using fallback
+2025-08-06 14:46:41,882 - src.utils.logging - INFO - Full draft compilation completed
+2025-08-06 14:46:41,884 - src.utils.logging - INFO - Step 6: Inserting citations...
+2025-08-06 14:51:56,878 - src.utils.logging - INFO - Research workflow completed successfully in 0:11:06.089171
+2025-08-06 14:51:57,252 - src.utils.logging - INFO - Results saved to: data\outputs\Quantum machine learning algorithms_20250806_145156
+2025-08-06 14:55:08,836 - src.utils.logging - INFO - Database initialized at: data/research.db
+2025-08-06 14:55:09,610 - src.utils.logging - INFO - Retrieved 20 themes
+2025-08-06 14:56:49,523 - src.utils.logging - INFO - Database initialized at: data/research.db
+2025-08-06 14:57:27,954 - src.utils.logging - INFO - Database initialized at: data/research.db
+2025-08-06 14:59:03,603 - src.utils.logging - INFO - Database initialized at: data/research.db
+2025-08-06 14:59:04,192 - src.utils.logging - WARNING - Error converting row to paper: Paper.__init__() got an unexpected keyword argument 'created_at'
+2025-08-06 14:59:04,194 - src.utils.logging - WARNING - Error converting row to paper: Paper.__init__() got an unexpected keyword argument 'created_at'
+2025-08-06 14:59:04,196 - src.utils.logging - WARNING - Error converting row to paper: Paper.__init__() got an unexpected keyword argument 'created_at'
+2025-08-06 14:59:04,199 - src.utils.logging - WARNING - Error converting row to paper: Paper.__init__() got an unexpected keyword argument 'created_at'
+2025-08-06 14:59:04,201 - src.utils.logging - WARNING - Error converting row to paper: Paper.__init__() got an unexpected keyword argument 'created_at'
+2025-08-06 14:59:04,203 - src.utils.logging - WARNING - Error converting row to paper: Paper.__init__() got an unexpected keyword argument 'created_at'
+2025-08-06 14:59:04,205 - src.utils.logging - INFO - Found 0 papers for query: 'Quantum machine learning algorithms'
+2025-08-06 15:40:01,064 - src.utils.logging - INFO - Database initialized at: data/research.db
+2025-08-06 15:40:20,135 - src.utils.logging - INFO - Initialized Gemini client with model: gemini-2.5-flash
+2025-08-06 15:40:20,139 - src.utils.logging - INFO - Using Semantic Scholar public API (no authentication)
+2025-08-06 15:40:20,146 - src.utils.logging - INFO - Initialized Gemini client with model: gemini-2.5-flash
+2025-08-06 15:40:20,149 - src.utils.logging - INFO - Initialized Gemini client with model: gemini-2.5-flash
+2025-08-06 15:40:20,153 - src.utils.logging - INFO - Initialized Gemini client with model: gemini-2.5-flash
+2025-08-06 15:40:20,156 - src.utils.logging - INFO - Initialized Gemini client with model: gemini-2.5-flash
+2025-08-06 15:40:20,159 - src.utils.logging - INFO - Research crew initialized with all agents
+2025-08-06 15:40:20,165 - src.utils.logging - INFO - Starting research workflow for: Covid-19
+2025-08-06 15:40:20,168 - src.utils.logging - INFO - Step 1: Conducting literature survey...
+2025-08-06 15:40:20,169 - src.utils.logging - INFO - Starting literature survey for: Covid-19
+2025-08-06 15:40:33,965 - src.utils.logging - INFO - Searching for: Covid-19
+2025-08-06 15:40:33,967 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=Covid-19&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-08-06 15:40:35,798 - arxiv - INFO - Got first page: 100 of 203 total results
+2025-08-06 15:40:50,804 - src.utils.logging - INFO - Found 5 papers on arXiv for query: Covid-19
+2025-08-06 15:40:52,726 - src.utils.logging - ERROR - Bad request - check query format: {"error":"Unrecognized or unsupported fields: [doi]"}
+
+2025-08-06 15:40:52,730 - src.utils.logging - INFO - Removed 0 duplicates
+2025-08-06 15:41:19,322 - src.utils.logging - INFO - Literature survey completed: 5 relevant papers found
+2025-08-06 15:41:19,325 - src.utils.logging - INFO - Step 2: Extracting research notes...
+2025-08-06 15:41:19,327 - src.utils.logging - INFO - Processing 5 papers for note extraction
+2025-08-06 15:41:19,330 - src.utils.logging - INFO - Processing paper: The ventilation of buildings and other mitigating measures for COVID-19: a focus on winter 2020
+2025-08-06 15:41:43,067 - src.utils.logging - INFO - Extracted 5 notes (5 saved) from paper: The ventilation of buildings and other mitigating measures for COVID-19: a focus on winter 2020
+2025-08-06 15:41:43,070 - src.utils.logging - INFO - Processing paper: COVID-19: A Survey on Public Medical Imaging Data Resources
+2025-08-06 15:42:03,728 - src.utils.logging - INFO - Extracted 6 notes (6 saved) from paper: COVID-19: A Survey on Public Medical Imaging Data Resources
+2025-08-06 15:42:03,731 - src.utils.logging - INFO - Processing paper: A model for the outbreak of COVID-19: Vaccine effectiveness in a case study of Italy
+2025-08-06 15:42:16,756 - src.utils.logging - INFO - Extracted 7 notes (7 saved) from paper: A model for the outbreak of COVID-19: Vaccine effectiveness in a case study of Italy
+2025-08-06 15:42:16,759 - src.utils.logging - INFO - Processing paper: Avoiding COVID-19: Aerosol Guidelines
+2025-08-06 15:42:29,522 - src.utils.logging - INFO - Extracted 7 notes (7 saved) from paper: Avoiding COVID-19: Aerosol Guidelines
+2025-08-06 15:42:29,526 - src.utils.logging - INFO - Processing paper: Technology and COVID-19: How Reliant is Society on Technology?
+2025-08-06 15:42:50,669 - src.utils.logging - INFO - Extracted 4 notes (4 saved) from paper: Technology and COVID-19: How Reliant is Society on Technology?
+2025-08-06 15:42:50,671 - src.utils.logging - INFO - Progress: 5/5 papers processed, 29 notes extracted
+2025-08-06 15:42:50,674 - src.utils.logging - INFO - Note extraction completed: 29 notes from 5/5 papers
+2025-08-06 15:42:50,676 - src.utils.logging - INFO - Step 3: Synthesizing research themes...
+2025-08-06 15:42:50,679 - src.utils.logging - INFO - Synthesizing themes from 29 research notes
+2025-08-06 15:42:50,694 - src.utils.logging - INFO - Created 13 note clusters
+2025-08-06 15:42:55,451 - src.utils.logging - INFO - Created theme: Knowledge Synthesis: Indoor COVID-19 Transmission & Mitigation
+2025-08-06 15:43:00,454 - src.utils.logging - INFO - Created theme: Open COVID-19 Medical Imaging Data Resource Survey
+
+**DESCRIPTION:**
+This theme centers on a compreh
+2025-08-06 15:43:06,795 - src.utils.logging - INFO - Created theme: Mathematical Modeling of Asymptomatic COVID-19 Spread
+2025-08-06 15:43:13,110 - src.utils.logging - INFO - Created theme: Mathematical Model for COVID-19 Aerosol Transmission
+2025-08-06 15:43:19,028 - src.utils.logging - INFO - Created theme: Paradoxical Role of Social Media in COVID-19 Pandemic
+
+**DESCRIPTION:** This theme investigates the 
+2025-08-06 15:43:19,516 - src.utils.logging - INFO - Synthesized 5 research themes
+2025-08-06 15:43:19,518 - src.utils.logging - INFO - Step 4: Generating citations...
+2025-08-06 15:43:19,601 - src.utils.logging - INFO - Generated citation for: The ventilation of buildings and other mitigating measures for COVID-19: a focus on winter 2020
+2025-08-06 15:43:19,686 - src.utils.logging - INFO - Generated citation for: COVID-19: A Survey on Public Medical Imaging Data Resources
+2025-08-06 15:43:19,771 - src.utils.logging - INFO - Generated citation for: A model for the outbreak of COVID-19: Vaccine effectiveness in a case study of Italy
+2025-08-06 15:43:19,856 - src.utils.logging - INFO - Generated citation for: Avoiding COVID-19: Aerosol Guidelines
+2025-08-06 15:43:19,941 - src.utils.logging - INFO - Generated citation for: Technology and COVID-19: How Reliant is Society on Technology?
+2025-08-06 15:43:19,943 - src.utils.logging - INFO - Step 5: Writing paper draft...
+2025-08-06 15:43:19,945 - src.utils.logging - INFO - Compiling full draft for: Covid-19
+2025-08-06 15:43:42,035 - src.utils.logging - WARNING - Response blocked due to safety concerns - using fallback
+2025-08-06 15:45:31,778 - src.utils.logging - INFO - Full draft compilation completed
+2025-08-06 15:45:31,780 - src.utils.logging - INFO - Step 6: Inserting citations...
+2025-08-06 15:46:10,306 - src.utils.logging - WARNING - Response blocked due to safety concerns - using fallback
+2025-08-06 15:47:00,359 - src.utils.logging - WARNING - Response blocked due to safety concerns - using fallback
+2025-08-06 15:47:27,596 - src.utils.logging - WARNING - Response blocked due to safety concerns - using fallback
+2025-08-06 15:47:55,972 - src.utils.logging - WARNING - Response blocked due to safety concerns - using fallback
+2025-08-06 15:48:06,288 - src.utils.logging - INFO - Research workflow completed successfully in 0:07:46.120438
+2025-08-06 15:48:06,437 - src.utils.logging - INFO - Results saved to: data\outputs\Covid-19_20250806_154806
+2025-08-06 15:52:37,785 - src.utils.logging - INFO - Database initialized at: data/research.db
+2025-08-06 15:52:38,502 - src.utils.logging - INFO - Found 5 papers for query: 'COVID-19'
